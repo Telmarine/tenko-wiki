@@ -16,14 +16,14 @@
   <a class="brand" href="index.html"><span class="eyebrow">Tenko MC</span><br><span class="name">Server Wiki</span></a>
   <input id="wiki-search" type="search" placeholder="Search the wiki" autocomplete="off" aria-label="Search the wiki">
   <ul class="search-results" id="search-results" hidden></ul>
-  <nav id="side-nav" aria-label="Wiki pages"><div class="nav-group"><p class="nav-group-title">Start here</p><ul><li><a class="nav-link" href="index.html">Overview</a></li><li><a class="nav-link" href="rules.html">Rules</a></li><li><a class="nav-link" href="faq.html">FAQ</a></li></ul></div><div class="nav-group"><p class="nav-group-title">Systems</p><ul><li><a class="nav-link" href="coins.html">Coins & Shops</a></li><li><a class="nav-link" href="crates.html">Crates & Keys</a></li><li><a class="nav-link" href="rewards.html" aria-current="page">Playtime & Voting</a><ul class="toc"><li><a href="#rufus">Playtime rewards</a></li><li><a href="#tiers">Reward tiers</a></li><li><a href="#voting">Voting</a></li></ul></li><li><a class="nav-link" href="ranks.html">Ranks & Limits</a></li><li><a class="nav-link" href="claims.html">Claims</a></li><li><a class="nav-link" href="teams.html">Teams</a></li><li><a class="nav-link" href="worlds.html">Travel & Worlds</a></li><li><a class="nav-link" href="npcs.html">NPCs</a></li></ul></div><div class="nav-group"><p class="nav-group-title">Reference</p><ul><li><a class="nav-link" href="commands.html">Commands</a></li><li><a class="nav-link" href="mods.html">Mod Wiki</a></li><li><a class="nav-link" href="install.html">Install Guide</a></li></ul></div></nav>
+  <nav id="side-nav" aria-label="Wiki pages"><div class="nav-group"><p class="nav-group-title">Start here</p><ul><li><a class="nav-link" href="index.html">Overview</a></li><li><a class="nav-link" href="rules.html">Rules</a></li><li><a class="nav-link" href="faq.html">FAQ</a></li></ul></div><div class="nav-group"><p class="nav-group-title">Systems</p><ul><li><a class="nav-link" href="coins.html">Coins & Shops</a></li><li><a class="nav-link" href="crates.html">Crates & Keys</a></li><li><a class="nav-link" href="rewards.html" aria-current="page">Playtime & Voting</a><ul class="toc"><li><a href="#rufus">Playtime rewards</a></li><li><a href="#tiers">Reward tiers</a></li><li><a href="#voting">Voting</a></li><li><a href="#vote-party">Vote parties</a></li></ul></li><li><a class="nav-link" href="ranks.html">Ranks & Limits</a></li><li><a class="nav-link" href="claims.html">Claims</a></li><li><a class="nav-link" href="teams.html">Teams</a></li><li><a class="nav-link" href="worlds.html">Travel & Worlds</a></li><li><a class="nav-link" href="npcs.html">NPCs</a></li></ul></div><div class="nav-group"><p class="nav-group-title">Reference</p><ul><li><a class="nav-link" href="commands.html">Commands</a></li><li><a class="nav-link" href="mods.html">Mod Wiki</a></li><li><a class="nav-link" href="install.html">Install Guide</a></li></ul></div></nav>
   <div class="side-facts"><b>play.tenkominecraft.com</b><br>1.21.1 · NeoForge 21.1.268<br><a href="https://discord.gg/GGQyUzt2Rq" target="_blank" rel="noopener">Discord</a></div>
 </aside>
 <main>
 <article class="content">
   <div class="crumbs"><a href="index.html">Guide</a> / Systems</div>
   <h1>Playtime & Voting</h1>
-  <p class="lede">Two things pay you for being part of the server: time spent playing, collected from Rufus, and votes on the server lists, which give Vote Coins and ranks.</p>
+  <p class="lede">Two things pay you for being part of the server: time spent playing, collected from Rufus, and votes on the server lists, which give Vote Coins, ranks and vote parties.</p>
   
 <h2 id="rufus">Playtime rewards<a class="anchor" href="#rufus" aria-label="Link to this section">#</a></h2>
 <p><b>Rufus, The Timekeepa</b> at spawn tracks how long you've played. There are 20 reward tiers, from 1 hour up to 128 hours. Right-click Rufus and he hands over everything you've earned and haven't collected yet, all at once, then tells you how long until the next one.</p>
@@ -51,8 +51,27 @@
 <ul>
 <li>gives you a <b>Vote Coin</b>, which opens the <a href="crates.html#vote">Vote Crate</a></li>
 <li>adds 1 to your vote total, which decides your <a href="ranks.html">rank</a></li>
+<li>adds 1 to the server-wide <a href="#vote-party">vote party</a> meter</li>
 </ul>
 <p>At six votes a day, Ichibi takes 5 days and Tenko rank about five months.</p>
+
+<h2 id="vote-party">Vote parties<a class="anchor" href="#vote-party" aria-label="Link to this section">#</a></h2>
+<p>Every vote from every player fills one server-wide meter. When it reaches <b>500 votes</b>, a vote party starts for everyone online. Type <code>/voteparty</code> to see how full the meter is. A bar shows up at the top of the screen when it's close.</p>
+<p>When a party is coming, a countdown starts with a clickable <b>Join</b> in chat (or type <code>/voteparty join</code>) to go to the party. When it's over you stay where you are, so grab your loot and head home on your own.</p>
+<div class="table-wrap"><table><thead><tr><th>Party</th><th>What happens</th></tr></thead><tbody>
+<tr><td>Gift</td><td>Everyone online gets a <b>Present</b>. Right-click it to open a 9-slot window of rewards. You can keep it or trade it before you open it.</td></tr>
+<tr><td>Drop</td><td>Loot rains down around you, wherever you are. Only you can see and pick up yours.</td></tr>
+<tr><td>Pi&ntilde;ata</td><td>Rainbow llamas wander the party spot. Hit them to knock out loot only you can see, with a final burst when one breaks.</td></tr>
+<tr><td>Vault</td><td>Everyone gets <b>Party Keys</b>. Each key opens the party Vault once for one prize. Keys can be traded or sold.</td></tr>
+<tr><td>Buff</td><td>Potion effects for everyone online, wherever they are.</td></tr>
+<tr><td>Boss</td><td>A giant rainbow creeper that throws fireballs. Loot is shared out by damage dealt. A fireball that would kill you knocks you out instead: you're sent to the knockout spot with half a heart, keep what you earned, and miss the boss loot. The knockout spot heals you fast.</td></tr>
+<tr><td>Raffle</td><td>Every vote since the last raffle is one entry. Winners are drawn, then the entries reset.</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Crystal Shards:</b> every hit on a Pi&ntilde;ata llama or the Boss puts a Crystal Shard in your inventory. Hang on to them.</li>
+<li><b>Full inventory?</b> Anything that doesn't fit waits in <code>/voteparty claim</code>.</li>
+<li><b>Top voters:</b> <code>/voteparty top</code> shows this month's top voters. The top spots win prizes at the end of the month.</li>
+</ul>
 
   <nav class="pager" aria-label="Pages"><a class="prev" href="crates.html"><span>Previous</span>Crates & Keys</a><a class="next" href="ranks.html"><span>Next</span>Ranks & Limits</a></nav>
   <footer>Tenko MC · TMC Modpack 1.4 · NeoForge 21.1.268 · Minecraft 1.21.1 · <a href="mods.html">Mod Wiki</a> · <a href="install.html">Install Guide</a></footer>
